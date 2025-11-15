@@ -1,3 +1,34 @@
+/**
+ * EmployeeList Component
+ * ----------------------
+ * Main container component that manages the entire employee directory logic.
+ * 
+ * Responsibilities:
+ * - Stores and manages employee data (CRUD operations)
+ * - Integrates SearchBar, EmployeeCard, and EmployeeForm components
+ * - Filters employees based on search input
+ * - Handles Add Employee and Edit Employee modes
+ * - Persists data in localStorage for long-term storage
+ * 
+ * State Variables:
+ * @state {Object} searchData - Controls search filter fields (name, department)
+ * @state {Object|null} editingEmployee - Holds employee data being edited
+ * @state {boolean} isAdding - Indicates when Add Employee form is active
+ * @state {Array<Object>} employees - List of all employees (stored in localStorage)
+ * 
+ * Functions:
+ * @function handleSearch - Updates search fields from SearchBar component
+ * @function handleEdit - Opens edit mode for a selected employee
+ * @function handleSave - Saves updated or newly added employee to state
+ * @function handleDelete - Removes employee by ID
+ * @function handleCancel - Closes form without saving
+ * 
+ * Children Components:
+ * - <SearchBar /> : Handles input for search filters
+ * - <EmployeeForm /> : Used for both Add + Edit modes
+ * - <EmployeeCard /> : Displays individual employee information
+ */
+
 import React, { useEffect, useState } from "react";
 import SearchBar from "../components/SearchBar";
 import EmployeeCard from "../components/EmployeeCard";

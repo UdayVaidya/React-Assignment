@@ -1,16 +1,147 @@
-# React + Vite
+# 📇 Employee Directory (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and clean **Employee Management System** built with **React**.  
+This app allows you to **search, add, edit, and delete employees**, with data stored in **localStorage** for persistence.
 
-Currently, two official plugins are available:
+Ideal for learning **React CRUD**, component communication, props/state flow, form handling, and state management.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🔍 Search Employees
+- Search by **name**
+- Filter by **department**
+- Real-time updates
 
-## Expanding the ESLint configuration
+### 🧑‍💼 Manage Employees
+- Add new employee  
+- Edit existing employee  
+- Delete employee  
+- Includes basic form validation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 💾 Local Storage Persistence
+- Data stays even after page refresh  
+- No backend required
+
+### 📦 Reusable Components
+- `SearchBar`
+- `EmployeeCard`
+- `EmployeeForm`
+- `EmployeeList` (main logic container)
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|-----------|---------|
+| **React** | UI development |
+| **TailwindCSS / CSS** | Styling |
+| **LocalStorage** | Client-side persistence |
+| **Vite** | Project setup |
+
+---
+
+## 📁 Folder Structure
+
+```
+src/
+│── components/
+│   ├── SearchBar.jsx
+│   ├── EmployeeCard.jsx
+│   ├── EmployeeForm.jsx
+│
+│── pages/
+│   ├── EmployeeList.jsx
+│
+│── assets/
+│   └── styles/
+│       └── EmployeeForm.css
+│
+│── App.jsx
+│── main.jsx
+```
+
+---
+
+## 🔧 Installation & Setup
+
+### 1. Clone the repository  
+```
+git clone https://github.com/your-username/employee-directory.git
+```
+
+### 2. Install dependencies  
+```
+npm install
+```
+
+### 3. Run the development server  
+```
+npm run dev
+```
+
+### 4. Build for production  
+```
+npm run build
+```
+
+---
+
+## 🧩 How It Works
+
+### **EmployeeList.jsx**
+- Holds main employee data  
+- Handles Add, Edit, Delete  
+- Syncs state to localStorage  
+- Filters employees using search fields
+
+### **EmployeeForm.jsx**
+- Reusable form for Add + Edit  
+- Pre-fills values in edit mode  
+- Sends data back using onSave()
+
+### **SearchBar.jsx**
+- Sends search input to parent  
+- Filters employees in real-time
+
+### **EmployeeCard.jsx**
+- Displays employee info  
+- Edit/Delete controls  
+
+---
+
+## 📊 Example Employee Object
+
+```
+{
+  "id": 1,
+  "name": "John Doe",
+  "role": "Frontend Developer",
+  "department": "Engineering"
+}
+```
+
+---
+
+## 📝 Future Improvements
+
+- Add profile picture upload  
+- Add sorting  
+- Add pagination  
+- Add toast notifications  
+- Add backend support  
+- Add dark mode  
+
+---
+
+## 🤝 Contributing
+
+Pull requests and suggestions are welcome.
+
+---
+
+## 📜 License
+
+MIT License.
